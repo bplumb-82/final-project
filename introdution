@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brandon's First Web Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"> 
+ <h1>Brandon Plumb</h1>
+<p class="tagline">An Old Man Trying To be Better.</p>
+</header>
+
+<nav>
+  <a href="#about">About Me</a>
+  <a href="#future">My Future</a>
+  <a href="#hobbies">My Hobbies</a>
+  <a href="#goals">Educational Goals</a>
+</nav>
+
+<main>
+  <h2><strong>WELCOME</strong></h2>
+<main>
+  <section id="about" class="profile-card">
+
+    <h2>About Me</h2>
+
+   <img src="images/Big Ben.jpeg" alt="Big Ben">
+
+  <p>Hello, I am Brandon, and this is a little about me.</p>
+
+<p>    I am a <em>HUGE</em> Pittsburgh Steelers fan.
+   I have been a fan since the late nineties,
+   And I attended my first game in Indianapolis in 2022.</p>
+</p>
+
+Check Out My favorite football team:
+   <a href="//https:www.steelers com/" target="_blank"
+    rel="noopener noreferrer">
+  Pittsburgh Steelers Offical website
+ </a>
+</p>
+
+ <p>
+  I am also a recovering alcoholic and addict.
+    I Just hit 5 years sober in September
+  </p>
+  </section>
+
+  <hr>
+
+<section id="My Future" class="profile-card">
+  <h3>My Future</h2>
+  <p>This is where i tell you the path im taking for my future.</p>
+
+  <p>My future goals are to finish my Network Administration degree and move forward with my education.</p>
+
+   <p>I also want to start the path into my future career in the field of IT.</p>
+
+   <p>I hope to get into AI in the future as it has sparked my interests.</p>
+  </section>
+
+  <hr>
+
+<section id="My Hobbies" class="profile-card">
+  <h2>My Hobbies</h2>
+  <p> Outside of work and school, I enjoy spending time in outdoor, peaceful settings rather than crowded enviroments.</p>
+  <p>Some of these hobbies are.</p>
+ <ul>
+  <li>Fishing</li>
+ <li>Camping</li>
+ <li>Exploring Historical Sites</li>
+ </ul>
+ </section>
+  
+<hr>
+<section id="Educational Goals" class="profile-card">
+  <p>What im doing to secure my future career.</p>
+  <table>
+    <caption>Educational Goals</caption>
+    <tr>
+      <th>Degree/Certifications</th>
+      <th>Objective</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>Associates Degree</td>
+      <td>Complete program</td>
+      <td>In Progress</td>
+    </tr>
+    <tr>
+      <td>Bachelors Degree</td>
+      <td>Start and complete</td>
+      <td>Waiting to start</td>
+    </tr>
+    <tr>
+      <td>CompTIA Network+/ETC</td>
+      <td>Obtain in future</td>
+      <td>Continuous Process of education</td>
+    </tr>
+  </table>
+</section>
+<section calss="profile-card interaction">
+  <h2>Thanks for Visiting!</h2>
+  <p>Click the button to recieve a message.</p>
+  <button id="messageButton">Click Here!</button>
+  <p id="welcomeMessage"></p>
+</section>
+</main>
+
+<div class="'back-to-top">
+  <a href="#top">Back-to-Top</a>
+</div>
+
+<footer>
+  <p>Profile page created by Brandon Plumb</p>
+</footer>
+  </body>
+</html>
